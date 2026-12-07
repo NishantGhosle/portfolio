@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import {
   Space_Grotesk,
@@ -37,26 +38,38 @@ export const metadata: Metadata = {
   metadataBase: new URL(url),
 
   title:
-    "Nishant Ghosle | Senior AI Engineer | Generative AI & Agentic AI",
+    "Nishant Ghosle | Full Stack Engineer | Generative AI & Agentic AI",
 
   description:
-    "Senior AI Engineer specializing in Generative AI, RAG, Agentic AI, LLMOps and scalable backend systems using Python, FastAPI, LangChain, LangGraph, pgvector, Redis and AWS.",
+    "Full Stack Engineer with 3+ years of experience building production-ready Generative AI applications, Agentic AI workflows, enterprise RAG systems and real-time voice AI solutions using Python, FastAPI, LangChain, LangGraph, React, PostgreSQL and AWS.",
 
   keywords: [
     "Nishant Ghosle",
+    "Full Stack Engineer",
     "AI Engineer",
-    "Senior AI Engineer",
     "Generative AI Engineer",
     "Agentic AI Engineer",
     "RAG Engineer",
-    "LLMOps",
+    "Multi-Agent Systems",
+    "Enterprise RAG",
+    "Real-Time Voice AI",
+    "LLM Engineering",
     "LangChain",
     "LangGraph",
+    "MCP",
+    "FastMCP",
     "FastAPI",
     "Python",
+    "Node.js",
+    "React",
+    "TypeScript",
     "OpenAI",
+    "Pinecone",
+    "PostgreSQL",
     "pgvector",
+    "Redis",
     "AWS",
+    "Docker",
   ],
 
   authors: [
@@ -67,20 +80,21 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Nishant Ghosle | Senior AI Engineer | Generative AI & Agentic AI",
+      "Nishant Ghosle | Full Stack Engineer | Generative AI & Agentic AI",
 
     description:
-      "Building production Generative AI, RAG and Agentic AI systems with Python, FastAPI, LangChain, LangGraph and scalable cloud infrastructure.",
+      "Building production-ready Generative AI applications, enterprise RAG systems, multi-agent workflows and real-time voice AI solutions.",
 
     url,
+    siteName: "Nishant Ghosle Portfolio",
     type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Nishant Ghosle | Senior AI Engineer",
+    title: "Nishant Ghosle | Full Stack Engineer",
     description:
-      "Generative AI · RAG · Agentic AI · LLMOps · Backend Systems",
+      "Generative AI · Agentic AI · RAG · Multi-Agent Systems · Voice AI · Backend Engineering",
   },
 };
 
@@ -90,7 +104,10 @@ const jsonLd = {
 
   name: "Nishant Ghosle",
 
-  jobTitle: "Senior AI Engineer",
+  jobTitle: "Full Stack Engineer",
+
+  description:
+    "Software Engineer with 3+ years of experience building production backend systems, full-stack web applications and Generative AI platforms.",
 
   email: "mailto:nishantghosle7@gmail.com",
 
@@ -109,17 +126,30 @@ const jsonLd = {
   knowsAbout: [
     "Generative AI",
     "Agentic AI",
-    "RAG",
-    "LLMOps",
+    "Multi-Agent Systems",
+    "Retrieval-Augmented Generation",
+    "Hybrid Search",
+    "LLM Evaluation",
     "LangChain",
     "LangGraph",
+    "MCP",
+    "FastMCP",
     "Python",
     "FastAPI",
-    "OpenAI",
+    "Node.js",
+    "Express.js",
+    "React",
+    "TypeScript",
+    "WebSockets",
     "PostgreSQL",
     "pgvector",
+    "Pinecone",
+    "MongoDB",
     "Redis",
     "AWS",
+    "Docker",
+    "Ragas",
+    "LangSmith",
   ],
 };
 
