@@ -1,129 +1,155 @@
+
 const EMAIL = "nishantghosle7@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/nishant-ghosle-b28a14247";
 
 const nav = ["About", "Experience", "Projects", "Skills", "Contact"];
 
 const stats = [
-  { v: "4+ yrs", l: "software engineering experience" },
-  { v: "10K+", l: "concurrent users served" },
-  { v: "89%", l: "context precision in RAG" },
-  { v: "−45%", l: "agent workflow failures" },
+  { v: "3+ yrs", l: "software engineering experience" },
+  { v: "1,000+", l: "documents processed in RAG" },
+  { v: "89%", l: "Recall@5 in hybrid retrieval" },
+  { v: "80%+", l: "routine voice bookings automated" },
 ];
 
 const pillars = [
   {
     t: "Generative AI & RAG",
-    d: "Enterprise RAG pipelines, hybrid retrieval, embeddings, reranking, structured outputs, evaluation and LLM observability.",
+    d: "Enterprise RAG pipelines, OCR-based document ingestion, hybrid search, BM25, vector retrieval, reranking, citations and LLM evaluation.",
   },
   {
-    t: "Agentic AI",
-    d: "Stateful multi-agent workflows, tool calling, conditional execution, checkpointing, recovery and autonomous task execution.",
+    t: "Agentic AI & Multi-Agent Systems",
+    d: "LangGraph supervisor-worker architectures, specialized agents, MCP integrations, tool calling, state management, validation and human-in-the-loop workflows.",
   },
   {
-    t: "Backend & Cloud",
-    d: "FastAPI, Node.js, asynchronous processing, Redis, microservices, Docker, AWS and CI/CD for scalable AI systems.",
+    t: "Backend & Cloud Engineering",
+    d: "Python, FastAPI, Node.js, asynchronous processing, WebSockets, PostgreSQL, Redis, Docker, AWS and production microservices.",
   },
 ];
 
 const jobs = [
   {
     org: "Pqxel Inc",
-    role: "AI Engineer",
-    when: "Jan 2024 – Present",
+    role: "Full Stack Engineer",
+    when: "Mar 2024 – Present",
     where: "Canada · Remote",
     points: [
-      "Architected enterprise RAG pipelines using FastAPI, LangChain and pgvector, improving context precision from 68% to 89% and reducing hallucinations by 32%.",
-      "Engineered stateful Agentic AI workflows using LangGraph and Celery with tool calling, conditional execution, retries and recovery mechanisms, reducing workflow failures by 45%.",
-      "Built and scaled high-concurrency FastAPI and Node.js microservices supporting 10K+ concurrent users with low-latency API performance.",
-      "Implemented Redis caching and optimized MongoDB aggregation pipelines, reducing backend/server load by 35%.",
-      "Built containerized AWS deployments using Docker and CI/CD with production monitoring and observability.",
+      "Architected a LangGraph supervisor-worker system coordinating 4 specialized agents, reducing LLM token consumption by 35% and workflow execution time by 60%.",
+      "Standardized tool integrations using FastMCP and MCP adapters across STDIO and HTTP transports, supporting 10+ standardized tool operations.",
+      "Implemented Pydantic validation and Human-in-the-Loop approval gates, reducing invalid agent executions by 40%.",
+      "Built an OCR and layout-aware document ingestion pipeline processing 1,000+ documents with 94%+ extraction accuracy.",
+      "Developed hybrid RAG retrieval using BM25, Pinecone, metadata filtering and cross-encoder reranking, achieving 89% Recall@5.",
+      "Built Agentic RAG workflows with query routing, evidence grading and query rewriting, achieving 92% answer faithfulness and reducing hallucinations by 40%.",
+      "Architected real-time voice AI pipelines using FastAPI WebSockets with mid-sentence interruption handling, maintaining sub-800ms response latency.",
+      "Developed 8 specialized voice AI agents for triage and scheduling, automating 80%+ of routine receptionist bookings.",
+      "Built multi-tenant clinic dashboards and patient self-service portals using React and TypeScript, reducing clinic onboarding time by 70%.",
     ],
   },
   {
-    org: "InfusAi Solutions",
-    role: "Software Engineer · AI & Backend",
-    when: "Sep 2022 – Dec 2023",
-    where: "Bhopal, India",
+    org: "InfusAi Business Solutions",
+    role: "Associate Consultant",
+    when: "Sep 2023 – Dec 2023",
+    where: "Bhopal · India",
     points: [
-      "Built REST microservices using Node.js and FastAPI along with Python automation workflows.",
-      "Resolved backend concurrency and race-condition issues, improving system reliability and API availability.",
-      "Integrated secure third-party APIs and payment workflows with validation, idempotency and automated testing.",
+      "Built an AI-powered semantic job-matching engine across 1,000+ live job listings, improving recruiter match relevance by 30% over keyword-based matching.",
+      "Developed asynchronous resume ingestion, document parsing and vector indexing pipelines using Celery and Redis, reducing bulk processing latency by 60%.",
+      "Implemented structured Pydantic extraction workflows for candidate skills, work history and education, achieving 95%+ field accuracy.",
+      "Built candidate job search and recruiter shortlisting dashboards using React and TypeScript, maintaining sub-150ms API response times.",
     ],
   },
 ];
 
 const projects = [
   {
-    name: "Enterprise RAG Knowledge Hub & LLMOps Pipeline",
-    d: "Enterprise RAG platform with hybrid semantic retrieval, reranking, semantic caching, SSE streaming and automated LLM evaluation using Ragas and LangSmith.",
+    name: "Agentic AI — Multi-Agent Workflow System",
+    d: "A LangGraph supervisor-worker architecture coordinating four specialized agents with standardized MCP tool integrations, persistent state management, structured validation and human approval workflows.",
     m: [
-      ["+85%", "retrieval relevance"],
-      ["−38%", "LLM token cost"],
+      ["−35%", "LLM token consumption"],
+      ["−60%", "workflow execution time"],
+      ["−40%", "invalid agent executions"],
     ],
     tech: [
+      "Python",
       "FastAPI",
+      "LangGraph",
       "LangChain",
-      "pgvector",
+      "FastMCP",
+      "OpenAI",
       "Redis",
+      "PostgreSQL",
       "LangSmith",
-      "Ragas",
-      "React",
+      "Docker",
     ],
-    flow: ["Query", "Hybrid retrieve", "Rerank", "LLM", "Evaluate"],
+    flow: ["Supervisor", "Specialized Agents", "MCP Tools", "Validation", "Approval"],
   },
 
   {
-    name: "Agentic AI Workflow System",
-    d: "Autonomous multi-agent workflow system supporting dynamic tool calling, conditional branching, structured outputs, self-healing execution and persistent state across worker restarts.",
+    name: "Enterprise RAG Knowledge Assistant",
+    d: "An enterprise knowledge assistant featuring OCR and layout-aware document ingestion, hybrid retrieval, cross-encoder reranking and Agentic RAG workflows with evidence grading, query rewriting, RBAC and page-level citations.",
     m: [
-      ["−40%", "tool execution failures"],
-      ["0", "lost workflows on restart"],
+      ["1,000+", "documents indexed"],
+      ["89%", "Recall@5"],
+      ["92%", "answer faithfulness"],
+      ["99.8%", "system uptime"],
     ],
     tech: [
+      "Python",
+      "FastAPI",
       "LangGraph",
       "LangChain",
-      "FastAPI",
-      "Redis",
       "OpenAI",
-      "React",
+      "Pinecone",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Ragas",
+      "OpenTelemetry",
     ],
-    flow: ["Plan", "Tool call", "Validate", "Recover", "Checkpoint"],
+    flow: ["Ingestion", "Hybrid Search", "Reranking", "Agentic RAG", "Answer"],
+  },
+
+  {
+    name: "Real-Time AI Voice Agent",
+    d: "A real-time, full-duplex AI voice platform using FastAPI WebSockets, streaming speech processing and specialized AI agents for automated patient triage and appointment scheduling. Includes a multi-tenant clinic dashboard and patient self-service portal.",
+    m: [
+      ["<800ms", "response latency"],
+      ["80%+", "routine bookings automated"],
+      ["−45%", "dropped calls"],
+      ["−70%", "clinic onboarding time"],
+    ],
+    tech: [
+      "Python",
+      "FastAPI",
+      "WebSockets",
+      "Streaming STT/TTS",
+      "LLMs",
+      "React",
+      "TypeScript",
+    ],
+    flow: ["Voice Input", "Speech Processing", "AI Agent", "Function Calling", "Response"],
   },
 
   {
     name: "AI-Powered Job Portal Platform",
-    d: "AI-powered job matching platform using semantic search to match resumes with job descriptions, with asynchronous document ingestion, embeddings and structured extraction.",
+    d: "An AI-powered job portal featuring semantic job matching, automated resume ingestion, document parsing, vector indexing and structured candidate information extraction for recruiter shortlisting.",
     m: [
-      ["+45%", "match relevance"],
-      ["−60%", "onboarding latency"],
+      ["1,000+", "live job listings"],
+      ["+30%", "match relevance"],
+      ["−60%", "bulk processing latency"],
+      ["95%+", "field extraction accuracy"],
     ],
     tech: [
+      "Python",
       "FastAPI",
+      "LangChain",
       "PostgreSQL",
       "pgvector",
       "Celery",
       "Redis",
       "Pydantic",
-      "OpenAI",
-    ],
-    flow: ["Upload", "Parse", "Embed", "Index", "Match"],
-  },
-
-  {
-    name: "Real-Time Booking Engine",
-    d: "High-concurrency booking platform using Redis distributed locks and atomic operations to prevent double bookings, with reliable Stripe webhook processing.",
-    m: [
-      ["0", "double bookings"],
-      ["Idempotent", "payment handling"],
-    ],
-    tech: [
-      "Node.js",
       "React",
-      "Redis",
-      "MongoDB",
-      "Stripe",
+      "TypeScript",
     ],
-    flow: ["Request", "Lock", "Reserve", "Pay", "Confirm"],
+    flow: ["Resume Upload", "Parsing", "Embeddings", "Vector Search", "Job Matching"],
   },
 ];
 
